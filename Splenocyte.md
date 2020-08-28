@@ -21,13 +21,13 @@ python eval.py --data Splenocyte --timestamp 20200820_163135
 
 ## Visualization
 
-The visualization of latent features will be saved as `scDEC_embedding.png` in the same result folder.
+The visualization of latent features will be saved as `scDEC_embedding.png` in the same results folder.
 
 ![](https://raw.githubusercontent.com/wiki/kimmo1019/scDEC/Splenocyte_tSNE.png)
 
 ## Clustering results 
 
-The clustering results will be saved as `scDEC_cluster.txt`. Each row denotes the predicted cluster id of each cell.
+The clustering results will be saved as `scDEC_cluster.txt` in the same results folder. Each row denotes the predicted cluster id of each cell.
 
 
 
