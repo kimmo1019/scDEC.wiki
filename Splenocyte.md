@@ -13,7 +13,7 @@ Downloaded Splenocyte dataset which has been formatted as input of scDEC from th
 python main_clustering.py --data Splenocyte --K 12 --dx 10 --dy 20
 ```
 
-The results will be saved in the `results/Splenocyte/20200820_163135_x_dim=10_y_dim=20_alpha=10.0_beta=10.0_ratio=0.2` folder.
+The training will take about 20 mins on a Linux server with Xeon(R) E5-2680 CPUs and a Tesla P100 GPU. The results will be saved in the `results/Splenocyte/20200820_163135_x_dim=10_y_dim=20_alpha=10.0_beta=10.0_ratio=0.2` folder.
 
 ```
 python eval.py --data Splenocyte --timestamp 20200820_163135
