@@ -19,10 +19,13 @@ The results will be saved in the `results/Splenocyte/20200820_163135_x_dim=10_y_
 python eval.py --data Splenocyte --timestamp 20200820_163135
 ```
 
+## Visualization
+
 The visualization of latent features will be saved as `scDEC_embedding.png` in the same result folder.
 
+![](https://raw.githubusercontent.com/wiki/kimmo1019/scDEC/Splenocyte_tSNE.png)
 
-
+## Clustering results will be saved as `scDEC_cluster.txt`
 
 
 
