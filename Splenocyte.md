@@ -27,7 +27,7 @@ The visualization of latent features will be saved as `scDEC_embedding.png` in t
 
 ## Clustering results 
 
-The clustering results will be saved as `scDEC_cluster.txt`. The second column denotes the predicted cluster id.
+The clustering results will be saved as `scDEC_cluster.txt`. Each row denotes the predicted cluster id of each cell.
 
 
 
