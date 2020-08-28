@@ -1,0 +1,31 @@
+# Tutorial on Splenocyte dataset
+
+## Installation
+
+```
+git clone https://github.com/kimmo1019/scDEC.git
+```
+Downloaded Splenocyte dataset which has been formatted as input of scDEC from the [zenode repository](https://zenodo.org/record/3984189#.XzDpJRNKhTY). Note that it should be located in the `datasets` folder.
+
+## Run scDEC
+
+```
+python main_clustering.py --data Splenocyte --K 12 --dx 10 --dy 20
+```
+
+The results will be saved in the `results/Splenocyte/20200820_163135_x_dim=10_y_dim=20_alpha=10.0_beta=10.0_ratio=0.2` folder.
+
+```
+python eval.py --data Splenocyte --timestamp 20200820_163135
+```
+
+The visualization of latent features will be saved as `scDEC_embedding.png` in the same result folder.
+
+
+
+
+
+
+
+
+
