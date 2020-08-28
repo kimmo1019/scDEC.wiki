@@ -25,7 +25,9 @@ The visualization of latent features will be saved as `scDEC_embedding.png` in t
 
 ![](https://raw.githubusercontent.com/wiki/kimmo1019/scDEC/Splenocyte_tSNE.png)
 
-## Clustering results will be saved as `scDEC_cluster.txt`
+## Clustering results 
+
+The clustering results will be saved as `scDEC_cluster.txt`. The second column denotes the predicted cluster id.
 
 
 
