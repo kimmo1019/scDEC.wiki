@@ -5,7 +5,7 @@
 ```
 git clone https://github.com/kimmo1019/scDEC.git
 ```
-Downloaded Mouse atlas dataset which has been formatted as input of scDEC from the [zenode repository](https://zenodo.org/record/3984189#.XzDpJRNKhTY). Note that it should be located in the `datasets` folder.
+Downloaded Mouse atlas dataset which has been formatted as input of scDEC from the [zenode repository](https://zenodo.org/record/3984189#.XzDpJRNKhTY). Note that it should be located in the `datasets` folder. Note that we provide the preprocessed data named `X_Y.npz`.
 
 ## Run scDEC
 
