@@ -5,7 +5,7 @@
 ```
 git clone https://github.com/kimmo1019/scDEC.git
 ```
-Downloaded Splenocyte dataset which has been formatted as input of scDEC from the [zenode repository](https://zenodo.org/record/3984189#.XzDpJRNKhTY). Note that it should be located in the `datasets` folder.
+Downloaded Splenocyte dataset which has been formatted as input of scDEC from the a [cloud server](https://cloud.tsinghua.edu.cn/f/66e4375eac1446a385c8/). Note that it should be located in the `datasets` folder.
 
 ## Run scDEC
 
