@@ -1,11 +1,11 @@
-# Tutorial on Splenocyte dataset
+# Tutorial on 10x multiome dataset
 
 ## Installation
 
 ```
 git clone https://github.com/kimmo1019/scDEC.git
 ```
-Downloaded Splenocyte dataset which has been formatted as input of scDEC from the a [cloud server](https://cloud.tsinghua.edu.cn/f/66e4375eac1446a385c8/). Note that it should be located in the `datasets` folder.
+Downloaded PBMC10k dataset which has been formatted as input of scDEC from the a [cloud server](https://cloud.tsinghua.edu.cn/f/66e4375eac1446a385c8/). Note that it should be located in the `datasets` folder.
 
 ## Run scDEC
 
